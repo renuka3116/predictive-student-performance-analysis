@@ -1,0 +1,14 @@
+Predictive Student Performance Analysis
+
+This project uses machine learning to predict student performance based on academic and behavioral data such as attendance, test scores, and assignments.
+It helps identify at-risk students early and provides actionable insights for educators to improve learning outcomes.
+
+Tech Stack: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
+Key Features:
+
+Data preprocessing and feature selection
+
+Model training and accuracy evaluation
+
+Performance visualization dashboards
